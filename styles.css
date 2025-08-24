@@ -1,0 +1,112 @@
+/* Styles for International News Hub */
+body {
+  width: 450px; /* Increased width for better layout */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f4f9;
+  color: #333;
+  margin: 0;
+  padding: 10px;
+}
+
+#main-container {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+#header {
+  background-color: #4a90e2;
+  color: white;
+  padding: 10px;
+  border-radius: 5px;
+  text-align: center;
+}
+
+#time-quote {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+#time {
+  font-size: 1.5em;
+  font-weight: bold;
+}
+
+#quote {
+  font-style: italic;
+  font-size: 0.9em;
+}
+
+#content {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+h2 {
+  margin: 0 0 10px 0;
+  color: #4a90e2;
+  border-bottom: 2px solid #4a90e2;
+  padding-bottom: 5px;
+}
+
+ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+  max-height: 200px;
+  overflow-y: auto;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  padding: 5px;
+}
+
+li {
+  padding: 8px;
+  border-bottom: 1px solid #eee;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+li:last-child {
+  border-bottom: none;
+}
+
+a {
+  text-decoration: none;
+  color: #0056b3;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+button {
+  background-color: #4a90e2;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 0.9em;
+}
+
+button:hover {
+  background-color: #357abd;
+}
+
+#add-bookmark {
+  width: 100%;
+  margin-top: 10px;
+}
+
+#bookmarks button {
+  background-color: #e74c3c;
+  margin-left: 10px;
+}
+
+#bookmarks button:hover {
+  background-color: #c0392b;
+}
